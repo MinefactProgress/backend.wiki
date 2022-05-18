@@ -44,3 +44,27 @@
 > /api/admin/status
 * Type: GET
 * Permission: Admin
+
+### SQL Query
+> /api/admin/query
+* Type: GET
+* Permission: Admin
+* Params:
+`query: SQL query`
+
+### Get Admin Settings
+> /api/admin/settings/get/:setting
+* Type: GET
+* Permission: Default (each setting has its own permission)
+* Params:
+`setting: Setting name (Optional)`
+
+### Set Admin Settings
+> /api/admin/settings/set
+* Type: POST
+* Permission: Admin
+
+### Get Random Image
+> /api/admin/getrandomimage
+* Type: GET
+* Permission: Admin
