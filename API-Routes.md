@@ -40,7 +40,7 @@
 
 ## Admin
 
-### Progress
+### Status
 > /api/admin/status
 * Type: GET
 * Permission: Admin
